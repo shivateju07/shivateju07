@@ -7,7 +7,6 @@
 *Multi-agent systems · MCP · Machine Learning · Deep Learning · Full-stack AI products*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shiva-theju-2bb1491b0)
-[![YouTube](https://img.shields.io/badge/YouTube-Tricky%20Code%20Telugu-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/shorts/0sabAMbScdE)
 [![Email](https://img.shields.io/badge/Email-shivateju05%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shivateju05@gmail.com)
 
 </div>
