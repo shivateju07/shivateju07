@@ -36,7 +36,6 @@ Five career paths with hierarchical roadmaps, learning tracker, dashboard analyt
 
 ## Currently Building
 - AURA v1 — scholarship deep-research agents for AP · TG · KA · KL · TN + central schemes
-- Tricky Code Telugu — daily Python-to-Agentic-AI tricky questions in Telugu + English
 
 ## Open To
 AI/ML Engineer · Python Developer · GenAI / Agentic AI roles
